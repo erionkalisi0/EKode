@@ -240,7 +240,7 @@ new IntersectionObserver((entries) => {
 const PF_LINKS = {
   orbit: '',
   aera: '',
-  ekode: 'https://ekode.erionkalisi711.workers.dev/',
+  ekode: 'https://ekode-tau.vercel.app/',
   forma: '',
   noma: '',
   solis: '',
