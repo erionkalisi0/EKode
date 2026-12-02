@@ -251,7 +251,7 @@ document.querySelectorAll('.pf-card').forEach((card) => {
   card.href = url || '#contact';
   if (url) { card.target = '_blank'; card.rel = 'noopener noreferrer'; }
   card.setAttribute('aria-label', card.querySelector('h3').textContent + (url ? ' — open website' : ' — get in touch'));
-  card.querySelector('.pf-info').insertAdjacentHTML('beforeend', '<span class="pf-ar" aria-hidden="true">↗</span>');
+  card.querySelector('.pf-info').insertAdjacentHTML('beforeend', '<span class="pf-ar" aria-hidden="true"><i class="ri-arrow-right-up-line"></i></span>');
 });
 
 /* View more / View less */
