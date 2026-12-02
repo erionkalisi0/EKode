@@ -1,6 +1,6 @@
 /* EKODE — Digital, beyond ordinary
-   Scripts: scroll reveal → preview scaling → dashboard → hero torus */
 
+Scripts: scroll reveal → preview scaling → dashboard → hero torus */
 /* ============================================================
    1. SCROLL REVEAL
    Adds `.in` to elements the first time they enter the viewport.
